@@ -1,0 +1,267 @@
+2024-11-19 14:49:11 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 14:49:13 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 14:49:17 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 14:49:17 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-19 15:14:24 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 15:14:25 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 15:14:29 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 15:14:29 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-19 15:21:24 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2024-11-19 15:21:24 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 15:21:25 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 15:21:28 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 15:21:28 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-19 15:24:11 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2024-11-19 15:24:11 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 15:24:12 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 15:24:15 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 15:24:15 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-19 15:29:22 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2024-11-19 15:29:22 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 15:29:23 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 15:29:24 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2024-11-19 15:29:24 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2024-11-19 15:29:24 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2024-11-19 15:29:25 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2024-11-19 15:29:25 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2024-11-19 15:29:26 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2024-11-19 15:29:26 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2024-11-19 15:29:26 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 15:29:26 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-19 15:40:37 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2024-11-19 15:40:38 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-19 15:40:39 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-19 15:40:40 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2024-11-19 15:40:40 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2024-11-19 15:40:40 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2024-11-19 15:40:41 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2024-11-19 15:40:41 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2024-11-19 15:40:42 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2024-11-19 15:40:42 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2024-11-19 15:40:42 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-19 15:40:42 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2024-11-20 11:02:06 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2024-11-20 11:02:07 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2024-11-20 11:02:10 [main] INFO  utils.LoggerHelper - Driver başlatıldı ve test hazırlandı.
+2024-11-20 11:02:11 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2024-11-20 11:02:11 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2024-11-20 11:02:11 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2024-11-20 11:02:12 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2024-11-20 11:02:12 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2024-11-20 11:02:13 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2024-11-20 11:02:13 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2024-11-20 11:02:14 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2024-11-20 11:02:14 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-01-07 16:44:58 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-01-07 16:44:58 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-01-07 16:45:01 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-01-07 16:45:04 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-01-07 16:45:04 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-01-07 16:45:04 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-01-07 16:45:05 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-01-07 16:45:05 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-01-07 16:45:06 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-01-07 16:45:06 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-01-07 16:45:06 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-01-07 16:45:06 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-01-07 19:44:21 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-01-07 19:44:22 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-01-07 19:44:25 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-01-07 19:44:27 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-01-07 19:44:27 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-01-07 19:44:27 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-01-07 19:44:28 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-01-07 19:44:28 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-01-07 19:44:29 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-01-07 19:44:30 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-01-07 19:44:30 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-01-07 19:44:31 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-01-07 20:05:14 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-01-07 20:05:15 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-01-07 20:05:16 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-01-07 20:05:19 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-01-07 20:05:19 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-01-07 20:05:19 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-01-07 20:05:20 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-01-07 20:05:20 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-01-07 20:05:21 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-01-07 20:05:22 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-01-07 20:05:22 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-01-07 20:05:22 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-01-07 20:11:29 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-01-07 20:11:29 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-01-07 20:11:31 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-01-07 20:11:32 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-01-07 20:11:32 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-01-07 20:11:32 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-01-07 20:11:33 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-01-07 20:11:33 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-01-07 20:11:34 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-01-07 20:11:34 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-01-07 20:11:34 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-01-07 20:11:35 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-04-08 18:55:56 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-04-08 18:55:56 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-04-08 18:55:58 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-04-08 18:55:59 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-04-08 18:55:59 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-04-08 18:55:59 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-04-08 18:56:00 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-04-08 18:56:00 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-04-08 18:56:01 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-04-08 18:56:04 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-04-08 18:56:04 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-04-08 18:56:04 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-04-08 18:59:23 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-04-08 18:59:23 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-04-08 18:59:24 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-04-08 18:59:25 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-04-08 18:59:25 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-04-08 18:59:25 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-04-08 18:59:26 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-04-08 18:59:26 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-04-08 18:59:27 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-04-08 18:59:42 [main] ERROR utils.LoggerHelper - Test başarısız oldu: User searches for a keyword on Google
+2025-04-08 18:59:42 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-04-08 20:25:02 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-04-08 20:25:02 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-04-08 20:25:04 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-04-08 20:25:05 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-04-08 20:25:05 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-04-08 20:25:05 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-04-08 20:25:07 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-04-08 20:25:07 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-04-08 20:25:08 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-04-08 20:25:11 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-04-08 20:25:11 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-04-08 20:25:11 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-04-29 19:15:49 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-04-29 19:15:50 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-04-29 19:15:54 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-04-29 19:15:56 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-04-29 19:15:56 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-04-29 19:15:56 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-04-29 19:15:57 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-04-29 19:15:58 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-04-29 19:15:59 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-04-29 19:15:59 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-04-29 19:15:59 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-04-29 19:15:59 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-04-29 19:19:35 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-04-29 19:19:36 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-04-29 19:19:37 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-04-29 19:19:39 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-04-29 19:19:39 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-04-29 19:19:39 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-04-29 19:19:40 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-04-29 19:19:41 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-04-29 19:19:42 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-04-29 19:19:45 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-04-29 19:19:45 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-04-29 19:19:45 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-05-01 16:04:12 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-05-01 16:04:12 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-05-01 16:04:14 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-05-01 16:04:15 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-05-01 16:04:15 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-05-01 16:04:15 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-05-01 16:04:16 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-05-01 16:04:16 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-05-01 16:04:17 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-05-01 16:04:32 [main] ERROR utils.LoggerHelper - Test başarısız oldu: User searches for a keyword on Google
+2025-05-01 16:04:32 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-05-01 16:05:26 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-05-01 16:05:26 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-05-01 16:05:27 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-05-01 16:05:28 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-05-01 16:05:28 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-05-01 16:05:28 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-05-01 16:05:29 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-05-01 16:05:29 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-05-01 16:05:30 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-05-01 16:05:44 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-05-01 16:05:44 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-05-01 16:05:44 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-06-18 16:07:19 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-06-18 16:07:20 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-06-18 16:07:24 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-06-18 16:07:25 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-06-18 16:07:25 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-06-18 16:07:25 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-06-18 16:07:26 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-06-18 16:07:26 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-06-18 16:07:27 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-06-18 16:07:42 [main] ERROR utils.LoggerHelper - Test başarısız oldu: User searches for a keyword on Google
+2025-06-18 16:07:42 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-06-18 16:08:31 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-06-18 16:08:32 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-06-18 16:08:34 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-06-18 16:08:34 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-06-18 16:08:34 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-06-18 16:08:34 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-06-18 16:08:35 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-06-18 16:08:35 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-06-18 16:08:36 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-06-18 16:08:54 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-06-18 16:08:54 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-06-18 16:08:54 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-06-18 19:26:46 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-06-18 19:26:47 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-06-18 19:26:51 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-06-18 19:26:52 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-06-18 19:26:52 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-06-18 19:26:52 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-06-18 19:26:53 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-06-18 19:26:53 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-06-18 19:26:54 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-06-18 19:27:09 [main] ERROR utils.LoggerHelper - Test başarısız oldu: User searches for a keyword on Google
+2025-06-18 19:27:10 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2025-06-18 19:27:18 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2025-06-18 19:27:19 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2025-06-18 19:27:22 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2025-06-18 19:27:22 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2025-06-18 19:27:22 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2025-06-18 19:27:22 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasında çerezler kabul edildi.
+2025-06-18 19:27:24 [main] INFO  stepdefinitions.GoogleSteps - Arama kutusuna şu anahtar kelime girildi: Java tutorials
+2025-06-18 19:27:24 [main] INFO  stepdefinitions.GoogleSteps - Arama işlemi gönderildi.
+2025-06-18 19:27:25 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçları doğrulanıyor: Java
+2025-06-18 19:27:38 [main] INFO  stepdefinitions.GoogleSteps - Arama sonuçlarında şu anahtar kelime bulundu: Java
+2025-06-18 19:27:38 [main] INFO  utils.LoggerHelper - Test başarıyla tamamlandı: User searches for a keyword on Google
+2025-06-18 19:27:38 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 18:51:11 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2026-04-09 18:51:11 [main] INFO  utils.LoggerHelper - Test Başlıyor: User searches for a keyword on Google
+2026-04-09 18:51:16 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 18:51:17 [main] INFO  stepdefinitions.GoogleSteps - Google ana sayfasına gidildi: https://www.google.com/
+2026-04-09 18:51:17 [main] INFO  stepdefinitions.GoogleSteps - Kullanıcı şu terimi arıyor: Java tutorials
+2026-04-09 18:51:32 [main] ERROR utils.LoggerHelper - Test başarısız oldu: User searches for a keyword on Google
+2026-04-09 18:51:32 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 18:54:40 [main] INFO  utils.LoggerHelper - Test Başlıyor: Valid Login
+2026-04-09 18:54:41 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 18:55:17 [main] ERROR utils.LoggerHelper - Test başarısız oldu: Valid Login
+2026-04-09 18:55:17 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 18:56:09 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2026-04-09 18:56:09 [main] INFO  utils.LoggerHelper - Test Başlıyor: Valid Login
+2026-04-09 18:56:11 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 18:56:41 [main] ERROR utils.LoggerHelper - Test başarısız oldu: Valid Login
+2026-04-09 18:56:42 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 19:07:16 [main] INFO  runners.TestRunner - Cucumber Test Runner başlatılıyor...
+2026-04-09 19:07:17 [main] INFO  utils.LoggerHelper - Test Başlıyor: Valid Login
+2026-04-09 19:07:19 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 19:07:49 [main] ERROR utils.LoggerHelper - Test başarısız oldu: Valid Login
+2026-04-09 19:07:50 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 19:12:43 [main] INFO  utils.LoggerHelper - Test Başlıyor: Valid Login
+2026-04-09 19:12:44 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 19:12:46 [main] ERROR utils.LoggerHelper - Test başarısız oldu: Valid Login
+2026-04-09 19:12:46 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 19:15:11 [main] INFO  runners.ResourceRunner - =========================================
+2026-04-09 19:15:11 [main] INFO  runners.ResourceRunner - 🔵 RESOURCE RUNNER BAŞLATILIYOR - ALLURE RAPOR AKTİF
+2026-04-09 19:15:11 [main] INFO  runners.ResourceRunner - =========================================
+2026-04-09 19:15:11 [main] INFO  utils.LoggerHelper - Test Başlıyor: Valid Login
+2026-04-09 19:15:13 [main] INFO  utils.LoggerHelper - Driver başlatıldı
+2026-04-09 19:15:43 [main] ERROR utils.LoggerHelper - Test başarısız oldu: Valid Login
+2026-04-09 19:15:44 [main] INFO  utils.LoggerHelper - Driver kapatıldı.
+2026-04-09 19:15:44 [main] INFO  runners.ResourceRunner - =========================================
+2026-04-09 19:15:44 [main] INFO  runners.ResourceRunner - 🟢 TESTLER TAMAMLANDI - ALLURE RAPORU HAZIRLANIYOR
+2026-04-09 19:15:44 [main] INFO  runners.ResourceRunner - =========================================
+2026-04-09 19:15:44 [main] INFO  runners.ResourceRunner - 📊 Raporu görmek için: mvn allure:serve
+2026-04-09 19:15:44 [main] INFO  runners.ResourceRunner - 📁 Rapor klasörü: target/allure-results
